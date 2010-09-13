@@ -1,6 +1,7 @@
 Rescached is a daemon that act as a DNS server, serve the clients queries, but also caching all that queries for later use. Unlike any other name-service daemon, rescached save all of cache objects when program exit and loaded it back to memory when started back.
 
-For non-technical explanation you can read it "here":http://journal.kilabit.org/rescached-is-here, or read user documentation "here":http://www.kilabit.org/rescached/rescached_-_doc_user.html.
+For non-technical explanation you can read it "here":http://journal.kilabit.org/rescached-is-here.
+For user documentation you can read it "here":http://www.kilabit.org/rescached/rescached_-_doc_user.html.
 
 h1. Installation
 
@@ -9,7 +10,7 @@ a quick note on how to install this program,
 @$ git clone git://github.com/shuLhan/rescached.git rescached.git@
 @$ git clone git://github.com/shuLhan/libvos.git libvos.git@
 @$ cd rescached.git/src@
-@$ ln -s ../../libvos.git lib
+@$ ln -s ../../libvos.git lib@
 @$ make@
 @$ sudo make install@
 
