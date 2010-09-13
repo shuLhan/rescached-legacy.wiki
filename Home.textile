@@ -10,13 +10,12 @@ a quick note on how to install this program,
 @$ cd rescached.git@
 @$ git clone git://github.com/shuLhan/libvos.git lib@
 @$ make@
-@$ cp rescached.cfg build/@
+@$ sudo make install@
 
-_edit rescached.cfg in build directory based on your need._
+_edit file "/etc/rescached/rescached.cfg" based on your needs._
 
 @$ vi /etc/resolv.conf@
 
 _add 127.0.0.1 as a nameserver._
 
-@$ cd build@
-@$ sudo ./rescached@
+@$ sudo /etc/init.d/rescached start@
