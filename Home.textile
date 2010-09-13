@@ -1,6 +1,4 @@
-Rescached is a daemon that act as DNS server, serve the client query, but also caching all that query for later use.
-
-Note: _This program is still work in progress, but works!_
+Rescached is a daemon that act as a DNS server, serve the clients queries, but also caching all that queries for later use.
 
 h1. Installation
 
