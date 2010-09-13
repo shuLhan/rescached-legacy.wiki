@@ -1,5 +1,7 @@
 Rescached is a daemon that act as a DNS server, serve the clients queries, but also caching all that queries for later use.
 
+For non-technical explanation you can read it "here":http://journal.kilabit.org/rescached-is-here.
+
 h1. Installation
 
 a quick note on how to install this program,
