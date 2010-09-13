@@ -1,9 +1,9 @@
 * allow rescached to be run on disk-based cache (without considering TTL in record answer) or normal DNS cache (with timeout based on TTL in record answer).
 * read and use /etc/hosts.
 * create an interface, using HTTP protocol, to allow user to remove specific name cache.
-* autosave caches at specific delay (configurable by user).
+* auto-save caches at specific delay (configurable by user).
 * compute parent server timeout/failures statistic, reorder them every time one of the parent server is timeout/failure.
-* set an answer TTL to maximum time.
+* -set an answer TTL to maximum time.-
 * -libvos: VSNPRINTF (%Xd)-
 * -Use Red-Black tree for building tree on buckets.-
 * -Processing one client request must not blocked the rest of the requests-.
