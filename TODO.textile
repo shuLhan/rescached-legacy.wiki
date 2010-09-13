@@ -1,17 +1,12 @@
-
 * autosave cache on specific delay (configurable by user).
 * compute parent server statistic for timeout/failure, reorder them every time one of the server is timeout/failure.
 * set a answer TTL to maximum time.
 * use one process for UDP and one process for TCP. Processing one client request must not blocked the rest of the requests.
 * remove additional and authorities sections from DNS packet, before program insert it to bucket.
 * libvos: VSNPRINTF(%[number]d)
-
-
-*DONE*
-
-* use Treap alg. for building tree on bucket.
-* make a backup file at exit; backup file name and path must be user configurable.
-* use 43 bucket of cache index, character 0-Z + others
-* implement threshold.
-* send_udp(address, buffer);
-* DNSQuery::set_id
+* -use Treap alg. for building tree on bucket.-
+* -make a backup file at exit; backup file name and path must be user configurable.-
+* -use 43 bucket of cache index, character 0-Z + others-
+* -implement threshold.-
+* -send_udp(address, buffer);-
+* -DNSQuery::set_id-
