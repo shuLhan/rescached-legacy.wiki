@@ -1,10 +1,10 @@
-* fix TCP request.
 * autosave cache on specific delay (configurable by user).
 * compute parent server statistic for timeout/failure, reorder them every time one of the server is timeout/failure.
 * set a answer TTL to maximum time.
 * use one process for UDP and one process for TCP.
 * Processing one client request must not blocked the rest of the requests.
 * libvos: VSNPRINTF (%Xd)
+* -fix TCP request.-
 * -do not extract all RR, only extract header to check reply code, name, and number of answers-.
 * -handle MX record.-
 * -remove additional and authorities sections from DNS packet, before program insert it to bucket.-
