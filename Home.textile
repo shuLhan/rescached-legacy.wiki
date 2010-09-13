@@ -8,9 +8,9 @@ a quick note on how to install this program,
 @$ cd rescached.git@
 @$ git clone git://github.com/shuLhan/libvos.git lib@
 @$ make@
-@$ cp rescached.conf build/@
+@$ cp rescached.cfg build/@
 
-_edit rescached.conf in build directory based on your need._
+_edit rescached.cfg in build directory based on your need._
 
 @$ vi /etc/resolv.conf@
 
