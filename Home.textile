@@ -1,1 +1,22 @@
-Welcome to the rescached wiki!
+Rescached is a daemon that act as DNS server, serve the client query, but also caching all that query for later use.
+
+Note: _This program is still work in progress, but works!_
+
+h1. Installation
+
+a quick note on how to install this program,
+
+@$ git clone git://github.com/shuLhan/rescached.git rescached.git@
+@$ cd rescached.git@
+@$ git clone git://github.com/shuLhan/libvos.git lib@
+@$ make@
+@$ cp rescached.conf build/@
+
+_edit rescached.conf in build directory based on your need._
+
+@$ vi /etc/resolv.conf@
+
+_add 127.0.0.1 as a nameserver._
+
+@$ cd build@
+@$ sudo ./rescached@
