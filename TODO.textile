@@ -1,4 +1,4 @@
-* use RBT for building tree on bucket.
+
 * autosave cache on specific delay (configurable by user).
 * compute parent server statistic for timeout/failure, reorder them every time one of the server is timeout/failure.
 * set a answer TTL to maximum time.
@@ -9,6 +9,7 @@
 
 *DONE*
 
+* use Treap alg. for building tree on bucket.
 * make a backup file at exit; backup file name and path must be user configurable.
 * use 43 bucket of cache index, character 0-Z + others
 * implement threshold.
