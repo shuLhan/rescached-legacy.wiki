@@ -1,0 +1,17 @@
+(sort by priority)
+
+* make a backup file at exit; backup file name and path must be user configurable.
+* use RBT for building tree on bucket.
+* compute parent server statistic for timeout/failure, reorder them every time one of the server is timeout/failure.
+* set a answer TTL to maximum time.
+* one process for UDP and one process for TCP. Processing one client request must not blocked the rest of the request.
+* remove additional and authorities section from DNS packet, before program insert it to bucket.
+* libvos: VSNPRINTF(%[number]d)
+
+
+*DONE (sort by time of finished)*
+
+* use 43 bucket of cache index, character 0-Z + others
+* implement threshold.
+* send_udp(address, buffer);
+* DNSQuery::set_id
