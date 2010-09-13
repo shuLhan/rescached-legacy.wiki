@@ -1,6 +1,6 @@
-* autosave caches on specific delay (configurable by user).
-* compute parent server statistic for timeout/failure, reorder them every time one of the server is timeout/failure.
-* set a answer TTL to maximum time.
+* autosave caches at specific delay (configurable by user).
+* compute parent server timeout/failures statistic, reorder them every time one of the parent server is timeout/failure.
+* set an answer TTL to maximum time.
 * -libvos: VSNPRINTF (%Xd)-
 * -Use Red-Black tree for building tree on buckets.-
 * -Processing one client request must not blocked the rest of the requests-.
