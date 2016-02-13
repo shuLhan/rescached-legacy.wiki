@@ -1,5 +1,5 @@
-
-* read and use /etc/hosts.
+* Detect modification on `/etc/hosts` and config file.
+* -read and use /etc/hosts.-
 * create an interface, using HTTP protocol, to allow user to remove specific name cache.
 * auto-save caches at specific delay (configurable by user).
 * compute parent server timeout/failures statistic, reorder them every time one of the parent server is timeout/failure.
